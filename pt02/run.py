@@ -239,6 +239,11 @@ def main() -> None:
     ARTIFACTS.mkdir(exist_ok=True)
 
     # Загрузка и разбиение корпуса:
+    lab01.download_corpus(
+        lab01.CORPUS_URL,
+        CORPUS,
+        "Война и мир"
+    )
     text = lab01.read_corpus(CORPUS)
     words = lab01.tokenize(text)
     split = int(len(words) * 0.9)
