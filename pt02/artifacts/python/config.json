@@ -1,0 +1,21 @@
+{
+  "corpus": "Django",
+  "files": 623,
+  "train_files": 560,
+  "val_files": 63,
+  "vocab_size": 1602,
+  "bpe_merges": 1500,
+  "d_model": 128,
+  "n_layers": 4,
+  "n_heads": 4,
+  "d_ff": 512,
+  "context": 128,
+  "n_params": 1219840,
+  "steps": 2000,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "train_tokens": 1120804,
+  "val_tokens": 82127,
+  "train_minutes": 13.095998554999824,
+  "device": "cpu"
+}
