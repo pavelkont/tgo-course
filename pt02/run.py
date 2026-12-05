@@ -1014,8 +1014,8 @@ def run_qwen_generation(device):
     speed_results = []
 
     for mode, use_cache in [
-        ("with_cache", True),
-        ("without_cache", False)
+        ("cache", True),
+        ("no_cache", False)
     ]:
         # Прогрев перед измерением:
         generate_qwen(
